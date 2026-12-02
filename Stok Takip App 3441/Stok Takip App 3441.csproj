@@ -66,6 +66,7 @@
     <Compile Include="musteriler.Designer.cs">
       <DependentUpon>musteriler.cs</DependentUpon>
     </Compile>
+    <Compile Include="Musterılerrr.cs" />
     <Compile Include="personeller.cs">
       <SubType>Form</SubType>
     </Compile>
