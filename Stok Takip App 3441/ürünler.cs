@@ -9,7 +9,12 @@ namespace Stok_Takip_App_3441
 {
     internal class ürünler
     {
-
+        public int urunKodu3441 {  get; set; }
+        public string urunAdi3441 {  get; set; }
+        public int KategorıID3441{  get; set; }
+        public int tedarikciID3441 {  get; set; }
+        public  int stokAdeti3441 {  get; set; }
+        public  string aciklamaa3441 {  get; set; }
 
     }
 }
