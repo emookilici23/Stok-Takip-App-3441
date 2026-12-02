@@ -100,6 +100,7 @@
     <Compile Include="yetkiler.Designer.cs">
       <DependentUpon>yetkiler.cs</DependentUpon>
     </Compile>
+    <Compile Include="yetkıler.cs" />
     <Compile Include="ürünler.cs" />
     <EmbeddedResource Include="Form1.resx">
       <DependentUpon>Form1.cs</DependentUpon>
