@@ -1,0 +1,1 @@
+C# ile geliştirilen, yönetici ve personel yetkilendirmesine sahip bir stok takip uygulamasıdır.  Yönetici ve personel giriş sistemi bulunmaktadır.  Ürün ekleme, silme, güncelleme ve stok kontrolü işlemleri yapılabilmektedir.
