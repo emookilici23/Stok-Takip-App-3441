@@ -17,5 +17,9 @@ namespace Stok_Takip_App_3441
         public string telefon3441 {  get; set; }
         public string mail3441 {  get; set; }
         public string adres3441 { get; set; }
+
+
+        SqlConnection bağlan;
+        SqlCommand komut;
     }
 }
