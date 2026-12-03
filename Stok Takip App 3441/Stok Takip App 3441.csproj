@@ -76,6 +76,7 @@
     <Compile Include="personellerr.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="satisIslemlerı.cs" />
     <Compile Include="satislar.cs">
       <SubType>Form</SubType>
     </Compile>
