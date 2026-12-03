@@ -26,7 +26,7 @@ namespace Stok_Takip_App_3441
         SqlCommand komut;
 
        
-         
+       
 
 
     }

@@ -20,6 +20,8 @@ namespace Stok_Takip_App_3441
         public string adres {  get; set; }
 
 
+        SqlConnection bağğ;
+        SqlCommand kom;
 
 
     }
