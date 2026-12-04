@@ -41,6 +41,9 @@
             this.label6 = new System.Windows.Forms.Label();
             this.maskedTextBox1 = new System.Windows.Forms.MaskedTextBox();
             this.dataGridView1 = new System.Windows.Forms.DataGridView();
+            this.button3441 = new System.Windows.Forms.Button();
+            this.button23441 = new System.Windows.Forms.Button();
+            this.button13441 = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
             this.SuspendLayout();
             // 
@@ -149,11 +152,47 @@
             this.dataGridView1.Size = new System.Drawing.Size(344, 253);
             this.dataGridView1.TabIndex = 12;
             // 
+            // button3441
+            // 
+            this.button3441.Image = global::Stok_Takip_App_3441.Properties.Resources.blue;
+            this.button3441.Location = new System.Drawing.Point(636, 400);
+            this.button3441.Name = "button3441";
+            this.button3441.Size = new System.Drawing.Size(98, 47);
+            this.button3441.TabIndex = 15;
+            this.button3441.Text = "GÜNCELLE";
+            this.button3441.TextImageRelation = System.Windows.Forms.TextImageRelation.TextBeforeImage;
+            this.button3441.UseVisualStyleBackColor = true;
+            // 
+            // button23441
+            // 
+            this.button23441.Image = global::Stok_Takip_App_3441.Properties.Resources.delete;
+            this.button23441.Location = new System.Drawing.Point(527, 400);
+            this.button23441.Name = "button23441";
+            this.button23441.Size = new System.Drawing.Size(83, 47);
+            this.button23441.TabIndex = 14;
+            this.button23441.Text = "SİL";
+            this.button23441.TextImageRelation = System.Windows.Forms.TextImageRelation.TextBeforeImage;
+            this.button23441.UseVisualStyleBackColor = true;
+            // 
+            // button13441
+            // 
+            this.button13441.Image = global::Stok_Takip_App_3441.Properties.Resources.circle1;
+            this.button13441.Location = new System.Drawing.Point(417, 400);
+            this.button13441.Name = "button13441";
+            this.button13441.Size = new System.Drawing.Size(83, 47);
+            this.button13441.TabIndex = 13;
+            this.button13441.Text = "EKLE";
+            this.button13441.TextImageRelation = System.Windows.Forms.TextImageRelation.TextBeforeImage;
+            this.button13441.UseVisualStyleBackColor = true;
+            // 
             // musteriler
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(862, 526);
+            this.Controls.Add(this.button3441);
+            this.Controls.Add(this.button23441);
+            this.Controls.Add(this.button13441);
             this.Controls.Add(this.dataGridView1);
             this.Controls.Add(this.maskedTextBox1);
             this.Controls.Add(this.label6);
@@ -190,5 +229,8 @@
         private System.Windows.Forms.Label label6;
         private System.Windows.Forms.MaskedTextBox maskedTextBox1;
         private System.Windows.Forms.DataGridView dataGridView1;
+        private System.Windows.Forms.Button button3441;
+        private System.Windows.Forms.Button button23441;
+        private System.Windows.Forms.Button button13441;
     }
 }
