@@ -41,6 +41,8 @@ namespace Stok_Takip_App_3441
         {
             komut.CommandText = "UPDATE kategorıler SET kategori_adi=@kadd WHERE kategori_id=@kid";
             komut.Parameters.AddWithValue("kid", kategorıID3441);
+
+
             komut.Parameters.AddWithValue("kadd", kategorAd3441);
             komut.ExecuteNonQuery();
         }

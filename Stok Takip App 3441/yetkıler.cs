@@ -14,7 +14,8 @@ namespace Stok_Takip_App_3441
         public string aciklamaa3441 {  get; set; }
 
 
-
+        SqlConnection bağlantı;
+        SqlCommand komut;
     }
 
 }
