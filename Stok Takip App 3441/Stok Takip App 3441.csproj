@@ -76,6 +76,13 @@
     <Compile Include="personellerr.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="satisdetaylari.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="satisdetaylari.Designer.cs">
+      <DependentUpon>satisdetaylari.cs</DependentUpon>
+    </Compile>
+    <Compile Include="satisDetaylarıİslem.cs" />
     <Compile Include="satisIslemlerı.cs" />
     <Compile Include="satislar.cs">
       <SubType>Form</SubType>
@@ -126,6 +133,9 @@
       <DependentUpon>Resources.resx</DependentUpon>
       <DesignTime>True</DesignTime>
     </Compile>
+    <EmbeddedResource Include="satisdetaylari.resx">
+      <DependentUpon>satisdetaylari.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="satislar.resx">
       <DependentUpon>satislar.cs</DependentUpon>
     </EmbeddedResource>
