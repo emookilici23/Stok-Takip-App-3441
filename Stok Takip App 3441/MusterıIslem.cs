@@ -7,7 +7,7 @@ using System.Data.SqlClient;
 
 namespace Stok_Takip_App_3441
 {
-    internal class Musterılerrr
+    internal class MusterıIslem
     { 
 
 

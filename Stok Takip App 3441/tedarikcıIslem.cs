@@ -8,7 +8,7 @@ using System.IO;
 
 namespace Stok_Takip_App_3441
 {
-    internal class tedarikcıler
+    internal class tedarikcıIslem
     {
 
         public int ID3441 {  get; set; }

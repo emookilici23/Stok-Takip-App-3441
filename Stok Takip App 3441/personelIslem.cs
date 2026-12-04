@@ -7,7 +7,7 @@ using System.Data.SqlClient;
 
 namespace Stok_Takip_App_3441
 {
-    internal class personellerr
+    internal class personelIslem
     {
 
         public int ıd3441 {  get; set; }

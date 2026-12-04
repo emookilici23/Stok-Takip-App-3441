@@ -8,13 +8,13 @@ using System.Data;
 
 namespace Stok_Takip_App_3441
 {
-    internal class kategorıler
+    internal class kategorıIslem
     {
         public int kategorıID3441 { get; set; }
         public string kategorAd3441 { get; set; }
 
 
-        public void  kategoriler()
+        public  kategorıIslem()
         {
             //Yapıcı VT, YOK OLMAZ
         }
