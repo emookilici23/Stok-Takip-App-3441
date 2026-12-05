@@ -29,15 +29,7 @@ namespace Stok_Takip_App_3441
 
         private void kategoriler_Load(object sender, EventArgs e)
         {
-            if (textBox2.UseSystemPasswordChar == true)
-            {
-                textBox2.UseSystemPasswordChar =false;
-            }
 
-            else
-            {
-                textBox2.UseSystemPasswordChar=true;
-            }
         
         }
     }

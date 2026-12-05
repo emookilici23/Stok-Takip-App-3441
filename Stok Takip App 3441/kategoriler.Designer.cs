@@ -31,7 +31,6 @@
             this.textBox2 = new System.Windows.Forms.TextBox();
             this.label2 = new System.Windows.Forms.Label();
             this.dataGridView1 = new System.Windows.Forms.DataGridView();
-            this.button1 = new System.Windows.Forms.Button();
             this.button3441 = new System.Windows.Forms.Button();
             this.button23441 = new System.Windows.Forms.Button();
             this.button13441 = new System.Windows.Forms.Button();
@@ -62,16 +61,6 @@
             this.dataGridView1.Name = "dataGridView1";
             this.dataGridView1.Size = new System.Drawing.Size(413, 107);
             this.dataGridView1.TabIndex = 7;
-            // 
-            // button1
-            // 
-            this.button1.Location = new System.Drawing.Point(379, 121);
-            this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(74, 20);
-            this.button1.TabIndex = 8;
-            this.button1.Text = "Göster";
-            this.button1.UseVisualStyleBackColor = true;
-            this.button1.Click += new System.EventHandler(this.button1_Click);
             // 
             // button3441
             // 
@@ -113,7 +102,6 @@
             this.ClientSize = new System.Drawing.Size(629, 399);
             this.Controls.Add(this.button3441);
             this.Controls.Add(this.button23441);
-            this.Controls.Add(this.button1);
             this.Controls.Add(this.dataGridView1);
             this.Controls.Add(this.label2);
             this.Controls.Add(this.textBox2);
@@ -133,7 +121,6 @@
         private System.Windows.Forms.TextBox textBox2;
         private System.Windows.Forms.Label label2;
         private System.Windows.Forms.DataGridView dataGridView1;
-        private System.Windows.Forms.Button button1;
         private System.Windows.Forms.Button button23441;
         private System.Windows.Forms.Button button3441;
     }

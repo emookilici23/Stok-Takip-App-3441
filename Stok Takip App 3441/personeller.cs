@@ -16,5 +16,20 @@ namespace Stok_Takip_App_3441
         {
             InitializeComponent();
         }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            if (textBox6.UseSystemPasswordChar == true)
+            {
+                textBox6.UseSystemPasswordChar = false;
+                button1.Text = "GİZLE";
+            }
+
+            else
+            {
+                textBox6.UseSystemPasswordChar = true;
+                button1.Text = "GÖSTER";
+            }
+        }
     }
 }
