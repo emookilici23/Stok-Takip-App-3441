@@ -6,6 +6,7 @@ using System.Drawing;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using System.Data.SqlClient;
 using System.Windows.Forms;
 
 namespace Stok_Takip_App_3441
@@ -16,5 +17,56 @@ namespace Stok_Takip_App_3441
         {
             InitializeComponent();
         }
+
+        private void button13441_Click(object sender, EventArgs e)
+        {
+            if (textBox2.Text == "" || textBox1.Text=="" || richTextBox1.Text=="")
+            {
+                MessageBox.Show("Lütfen boş bırakmayın.", "Hata", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+
+            else if (textBox2.Text.Length >= 30 || richTextBox1.Text.Length >= 50)
+            {
+                MessageBox.Show("Yetki adı en fazla 30, açıklama 50  karakter olmalıdır.", "Sınır", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+            else
+            {
+
+            }
+        
+        }
+
+        private void button23441_Click(object sender, EventArgs e)
+        {
+            if (textBox1.Text == "")
+            {
+                MessageBox.Show("Lütfen silinecek alanı  boş bırakmayın.", "Hata", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+
+            else
+            {
+
+            }
+        }
+
+        private void button3441_Click(object sender, EventArgs e)
+        {
+            if (textBox2.Text == "" || textBox1.Text == "" || richTextBox1.Text == "")
+            {
+                MessageBox.Show("Lütfen boş bırakmayın.", "Hata", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+
+            else if (textBox2.Text.Length >= 30 || richTextBox1.Text.Length>=50)
+            {
+                MessageBox.Show("Yetki adı en fazla 30, açıklama 50 karakter olmalıdır.", "Sınır", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+
+            else 
+            { 
+            
+            
+            }
+        }
     }
-}
+    }
+

@@ -7,6 +7,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using System.Data.SqlClient;
 
 namespace Stok_Takip_App_3441
 {
@@ -31,6 +32,46 @@ namespace Stok_Takip_App_3441
         {
 
         
+        }
+
+        private void button13441_Click(object sender, EventArgs e)
+        {
+            if( textBox2.Text == "")
+            {
+                MessageBox.Show("Lütfen boş bırakmayın.","Hata",MessageBoxButtons.OK, MessageBoxIcon.Error );
+            }
+
+           else if(textBox2.Text.Length >= 20)
+            {
+                MessageBox.Show("Kategori adı en fazla 20 karakter olmalıdır.", "Sınır", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+        
+        }
+
+        private void button23441_Click(object sender, EventArgs e)
+        {
+            if (textBox2.Text == "")
+            {
+                MessageBox.Show("Lütfen boş bırakmayın.", "Hata", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+
+            else if (textBox2.Text.Length >= 20)
+            {
+                MessageBox.Show("Kategori adı en fazla 20 karakter olmalıdır.", "Sınır", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+        }
+
+        private void button3441_Click(object sender, EventArgs e)
+        {
+            if (textBox2.Text == "")
+            {
+                MessageBox.Show("Lütfen boş bırakmayın.", "Hata", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+
+            else if (textBox2.Text.Length >= 20)
+            {
+                MessageBox.Show("Kategori adı en fazla 20 karakter olmalıdır.", "Sınır", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
         }
     }
 }
