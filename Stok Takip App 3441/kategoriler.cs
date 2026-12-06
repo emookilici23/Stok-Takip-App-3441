@@ -55,9 +55,9 @@ namespace Stok_Takip_App_3441
                 MessageBox.Show("Lütfen boş bırakmayın.", "Hata", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
 
-            else if (textBox2.Text.Length >= 20)
+            else if (textBox2.Text.Length >= 45)
             {
-                MessageBox.Show("Kategori adı en fazla 20 karakter olmalıdır.", "Sınır", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show("Kategori adı en fazla 45 karakter olmalıdır.", "Sınır", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
 
