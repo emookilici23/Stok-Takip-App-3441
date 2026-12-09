@@ -21,5 +21,68 @@ namespace Stok_Takip_App_3441
         {
 
         }
+
+        private void button13441_Click(object sender, EventArgs e)
+        {
+            if (textBox1.Text == "" || textBox2.Text == "" || textBox3.Text == "")
+            {
+                MessageBox.Show("Lütfen boş bırakmayın.", "Hata", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+
+            else if(textBox2.Text.Length>=45 || richTextBox1.Text.Length >= 100)
+            {
+                MessageBox.Show("Ürün Adı alanı en fazla 45, açıklama 100 karakterli olmalıdır.", "Sınır", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+            else
+            {
+
+            }
+
+            
+
+
+
+        
+        
+        }
+
+        private void button23441_Click(object sender, EventArgs e)
+        {
+            if (textBox1.Text == "" || textBox2.Text == "" || textBox3.Text == "" || richTextBox1.Text=="")
+            {
+                MessageBox.Show("Lütfen  Ürün Kodu (silinecek alan)  boş bırakmayın.", "Hata", MessageBoxButtons.OK, MessageBoxIcon.Error);
+
+
+            }
+
+            else
+            {
+
+            }
+        
+        
+        
+        }
+
+        private void button3441_Click(object sender, EventArgs e)
+        {
+
+            if (textBox1.Text == "" || textBox2.Text == "" || textBox3.Text == "")
+            {
+                MessageBox.Show("Lütfen boş bırakmayın.", "Hata", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+
+            else if (textBox2.Text.Length >= 45 || richTextBox1.Text.Length >= 100)
+            {
+                MessageBox.Show("Ürün Adı alanı en fazla 45, açıklama 100 karakterli olmalıdır.", "Sınır", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+            else
+            {
+
+            }
+
+
+
+        }
     }
 }

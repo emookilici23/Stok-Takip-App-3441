@@ -15,6 +15,7 @@ namespace Stok_Takip_App_3441
         public int tedarikciID3441 {  get; set; }
         public  int stokAdeti3441 {  get; set; }
         public  string aciklamaa3441 {  get; set; }
+        public decimal fiyat3441 { get; set; }
 
         SqlConnection bağlantı;
         SqlCommand komut;

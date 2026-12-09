@@ -163,6 +163,7 @@
             this.button3441.Text = "GÜNCELLE";
             this.button3441.TextImageRelation = System.Windows.Forms.TextImageRelation.TextBeforeImage;
             this.button3441.UseVisualStyleBackColor = true;
+            this.button3441.Click += new System.EventHandler(this.button3441_Click);
             // 
             // button23441
             // 
@@ -174,6 +175,7 @@
             this.button23441.Text = "SİL";
             this.button23441.TextImageRelation = System.Windows.Forms.TextImageRelation.TextBeforeImage;
             this.button23441.UseVisualStyleBackColor = true;
+            this.button23441.Click += new System.EventHandler(this.button23441_Click);
             // 
             // button13441
             // 
@@ -185,6 +187,7 @@
             this.button13441.Text = "EKLE";
             this.button13441.TextImageRelation = System.Windows.Forms.TextImageRelation.TextBeforeImage;
             this.button13441.UseVisualStyleBackColor = true;
+            this.button13441.Click += new System.EventHandler(this.button13441_Click);
             // 
             // urunler
             // 

@@ -15,5 +15,7 @@ namespace Stok_Takip_App_3441
         public int miktar3441 {  get; set; }
         public decimal Fiyat3441 {  get; set; }
 
+        
+
     }
 }

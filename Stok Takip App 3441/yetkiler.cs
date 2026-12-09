@@ -38,7 +38,7 @@ namespace Stok_Takip_App_3441
 
         private void button23441_Click(object sender, EventArgs e)
         {
-            if (textBox1.Text == "")
+            if (textBox1.Text == "" || textBox1.Text == "" || richTextBox1.Text == "")
             {
                 MessageBox.Show("Lütfen silinecek alanı  boş bırakmayın.", "Hata", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }

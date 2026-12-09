@@ -49,7 +49,7 @@ namespace Stok_Takip_App_3441
         private void button23441_Click(object sender, EventArgs e)
         {
 
-            if (textBox1.Text == "")
+            if (textBox1.Text == "" || textBox2.Text == "" || textBox3.Text == "" || textBox4.Text == "" || textBox5.Text == "" || maskedTextBox1.Text == "")
             {
                 MessageBox.Show("Lütfen  Satış ID alanını boş bırakmayın.", "Hata", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }

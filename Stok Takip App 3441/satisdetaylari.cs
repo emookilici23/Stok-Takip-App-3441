@@ -39,16 +39,17 @@ namespace Stok_Takip_App_3441
 
         private void button23441_Click(object sender, EventArgs e)
         {
-            if(textBox1.Text == ""){
+            if(textBox1.Text == "" || textBox2.Text==""|| textBox3.Text=="" || comboBox1.Text == "" || comboBox2.Text == "")
+            {
 
-                MessageBox.Show("Satış detay ID alanını boş bırakmayın", "Hata", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show("Satış detay ID (silinecek alan)  boş bırakmayın", "Hata", MessageBoxButtons.OK, MessageBoxIcon.Error);
                   
             }
         }
 
         private void button3441_Click(object sender, EventArgs e)
         {
-            if (textBox1.Text == "" || textBox2.Text == "" || textBox3.Text == "" || comboBox1.Text == "" || comboBox2.Text == "")
+            if (textBox1.Text == ""|| textBox2.Text == "" || textBox3.Text == "" || comboBox1.Text == "" || comboBox2.Text == "")
             {
                 MessageBox.Show("Lütfen boş bırakmayın.", "Hata", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
