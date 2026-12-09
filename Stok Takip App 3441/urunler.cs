@@ -50,7 +50,7 @@ namespace Stok_Takip_App_3441
         {
             if (textBox2.Text == "" || textBox3.Text == "" || textBox4.Text == "" || textBox5.Text == "" || richTextBox1.Text == "")
             {
-                MessageBox.Show("Lütfen  Ürün Kodu (silinecek alan)  boş bırakmayın.", "Hata", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show("Lütfen  boş bırakmayın.", "Hata", MessageBoxButtons.OK, MessageBoxIcon.Error);
 
 
             }
