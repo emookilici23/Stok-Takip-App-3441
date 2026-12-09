@@ -24,7 +24,7 @@ namespace Stok_Takip_App_3441
 
         private void button13441_Click(object sender, EventArgs e)
         {
-            if (textBox1.Text == "" || textBox2.Text == "" || textBox3.Text == "")
+            if ( textBox2.Text == "" || textBox3.Text == "" || textBox4.Text=="" || textBox5.Text=="" || richTextBox1.Text=="")
             {
                 MessageBox.Show("Lütfen boş bırakmayın.", "Hata", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
@@ -48,7 +48,7 @@ namespace Stok_Takip_App_3441
 
         private void button23441_Click(object sender, EventArgs e)
         {
-            if (textBox1.Text == "" || textBox2.Text == "" || textBox3.Text == "" || richTextBox1.Text=="")
+            if (textBox2.Text == "" || textBox3.Text == "" || textBox4.Text == "" || textBox5.Text == "" || richTextBox1.Text == "")
             {
                 MessageBox.Show("Lütfen  Ürün Kodu (silinecek alan)  boş bırakmayın.", "Hata", MessageBoxButtons.OK, MessageBoxIcon.Error);
 
@@ -67,7 +67,7 @@ namespace Stok_Takip_App_3441
         private void button3441_Click(object sender, EventArgs e)
         {
 
-            if (textBox1.Text == "" || textBox2.Text == "" || textBox3.Text == "")
+            if (textBox2.Text == "" || textBox3.Text == "" || textBox4.Text == "" || textBox5.Text == "" || richTextBox1.Text == "")
             {
                 MessageBox.Show("Lütfen boş bırakmayın.", "Hata", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }

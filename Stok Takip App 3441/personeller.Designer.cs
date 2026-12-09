@@ -29,7 +29,6 @@
         private void InitializeComponent()
         {
             this.maskedTextBox1 = new System.Windows.Forms.MaskedTextBox();
-            this.label6 = new System.Windows.Forms.Label();
             this.label5 = new System.Windows.Forms.Label();
             this.label4 = new System.Windows.Forms.Label();
             this.label3 = new System.Windows.Forms.Label();
@@ -39,7 +38,6 @@
             this.textBox4 = new System.Windows.Forms.TextBox();
             this.textBox3 = new System.Windows.Forms.TextBox();
             this.textBox2 = new System.Windows.Forms.TextBox();
-            this.textBox1 = new System.Windows.Forms.TextBox();
             this.label7 = new System.Windows.Forms.Label();
             this.label8 = new System.Windows.Forms.Label();
             this.textBox6 = new System.Windows.Forms.TextBox();
@@ -61,15 +59,6 @@
             this.maskedTextBox1.Name = "maskedTextBox1";
             this.maskedTextBox1.Size = new System.Drawing.Size(100, 20);
             this.maskedTextBox1.TabIndex = 23;
-            // 
-            // label6
-            // 
-            this.label6.AutoSize = true;
-            this.label6.Location = new System.Drawing.Point(100, 35);
-            this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(18, 13);
-            this.label6.TabIndex = 22;
-            this.label6.Text = "ID";
             // 
             // label5
             // 
@@ -144,13 +133,6 @@
             this.textBox2.Size = new System.Drawing.Size(100, 20);
             this.textBox2.TabIndex = 13;
             // 
-            // textBox1
-            // 
-            this.textBox1.Location = new System.Drawing.Point(181, 35);
-            this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(100, 20);
-            this.textBox1.TabIndex = 12;
-            // 
             // label7
             // 
             this.label7.AutoSize = true;
@@ -217,6 +199,7 @@
             this.button3441.Text = "GÜNCELLE";
             this.button3441.TextImageRelation = System.Windows.Forms.TextImageRelation.TextBeforeImage;
             this.button3441.UseVisualStyleBackColor = true;
+            this.button3441.Click += new System.EventHandler(this.button3441_Click);
             // 
             // button23441
             // 
@@ -228,6 +211,7 @@
             this.button23441.Text = "SİL";
             this.button23441.TextImageRelation = System.Windows.Forms.TextImageRelation.TextBeforeImage;
             this.button23441.UseVisualStyleBackColor = true;
+            this.button23441.Click += new System.EventHandler(this.button23441_Click);
             // 
             // button13441
             // 
@@ -239,6 +223,7 @@
             this.button13441.Text = "EKLE";
             this.button13441.TextImageRelation = System.Windows.Forms.TextImageRelation.TextBeforeImage;
             this.button13441.UseVisualStyleBackColor = true;
+            this.button13441.Click += new System.EventHandler(this.button13441_Click);
             // 
             // button1
             // 
@@ -267,7 +252,6 @@
             this.Controls.Add(this.label8);
             this.Controls.Add(this.label7);
             this.Controls.Add(this.maskedTextBox1);
-            this.Controls.Add(this.label6);
             this.Controls.Add(this.label5);
             this.Controls.Add(this.label4);
             this.Controls.Add(this.label3);
@@ -277,7 +261,6 @@
             this.Controls.Add(this.textBox4);
             this.Controls.Add(this.textBox3);
             this.Controls.Add(this.textBox2);
-            this.Controls.Add(this.textBox1);
             this.Name = "personeller";
             this.Text = "personeller";
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).EndInit();
@@ -289,7 +272,6 @@
         #endregion
 
         private System.Windows.Forms.MaskedTextBox maskedTextBox1;
-        private System.Windows.Forms.Label label6;
         private System.Windows.Forms.Label label5;
         private System.Windows.Forms.Label label4;
         private System.Windows.Forms.Label label3;
@@ -299,7 +281,6 @@
         private System.Windows.Forms.TextBox textBox4;
         private System.Windows.Forms.TextBox textBox3;
         private System.Windows.Forms.TextBox textBox2;
-        private System.Windows.Forms.TextBox textBox1;
         private System.Windows.Forms.Label label7;
         private System.Windows.Forms.Label label8;
         private System.Windows.Forms.TextBox textBox6;

@@ -28,11 +28,9 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.textBox1 = new System.Windows.Forms.TextBox();
             this.textBox2 = new System.Windows.Forms.TextBox();
             this.textBox3 = new System.Windows.Forms.TextBox();
             this.label13441 = new System.Windows.Forms.Label();
-            this.label2 = new System.Windows.Forms.Label();
             this.label34411 = new System.Windows.Forms.Label();
             this.label43441 = new System.Windows.Forms.Label();
             this.maskedTextBox1 = new System.Windows.Forms.MaskedTextBox();
@@ -46,13 +44,6 @@
             this.button13441 = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
             this.SuspendLayout();
-            // 
-            // textBox1
-            // 
-            this.textBox1.Location = new System.Drawing.Point(223, 88);
-            this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(177, 20);
-            this.textBox1.TabIndex = 0;
             // 
             // textBox2
             // 
@@ -76,15 +67,6 @@
             this.label13441.Size = new System.Drawing.Size(50, 13);
             this.label13441.TabIndex = 4;
             this.label13441.Text = "Firma Adı";
-            // 
-            // label2
-            // 
-            this.label2.AutoSize = true;
-            this.label2.Location = new System.Drawing.Point(167, 91);
-            this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(18, 13);
-            this.label2.TabIndex = 5;
-            this.label2.Text = "ID";
             // 
             // label34411
             // 
@@ -162,6 +144,7 @@
             this.button3441.Text = "GÜNCELLE";
             this.button3441.TextImageRelation = System.Windows.Forms.TextImageRelation.TextBeforeImage;
             this.button3441.UseVisualStyleBackColor = true;
+            this.button3441.Click += new System.EventHandler(this.button3441_Click);
             // 
             // button23441
             // 
@@ -173,6 +156,7 @@
             this.button23441.Text = "SİL";
             this.button23441.TextImageRelation = System.Windows.Forms.TextImageRelation.TextBeforeImage;
             this.button23441.UseVisualStyleBackColor = true;
+            this.button23441.Click += new System.EventHandler(this.button23441_Click);
             // 
             // button13441
             // 
@@ -184,6 +168,7 @@
             this.button13441.Text = "EKLE";
             this.button13441.TextImageRelation = System.Windows.Forms.TextImageRelation.TextBeforeImage;
             this.button13441.UseVisualStyleBackColor = true;
+            this.button13441.Click += new System.EventHandler(this.button13441_Click);
             // 
             // Tedarikciler
             // 
@@ -201,13 +186,11 @@
             this.Controls.Add(this.maskedTextBox1);
             this.Controls.Add(this.label43441);
             this.Controls.Add(this.label34411);
-            this.Controls.Add(this.label2);
             this.Controls.Add(this.label13441);
             this.Controls.Add(this.textBox3);
             this.Controls.Add(this.textBox2);
-            this.Controls.Add(this.textBox1);
             this.Name = "Tedarikciler";
-            this.Text = "Tedarikciler";
+            this.Load += new System.EventHandler(this.Tedarikciler_Load);
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
@@ -215,12 +198,9 @@
         }
 
         #endregion
-
-        private System.Windows.Forms.TextBox textBox1;
         private System.Windows.Forms.TextBox textBox2;
         private System.Windows.Forms.TextBox textBox3;
         private System.Windows.Forms.Label label13441;
-        private System.Windows.Forms.Label label2;
         private System.Windows.Forms.Label label34411;
         private System.Windows.Forms.Label label43441;
         private System.Windows.Forms.MaskedTextBox maskedTextBox1;
