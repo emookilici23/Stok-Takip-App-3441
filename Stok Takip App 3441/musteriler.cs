@@ -7,6 +7,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using System.Data.SqlClient;
 
 namespace Stok_Takip_App_3441
 {
@@ -37,7 +38,7 @@ namespace Stok_Takip_App_3441
 
         private void button23441_Click(object sender, EventArgs e)
         {
-            if (textBox2.Text == "" ||  textBox3.Text == "" || textBox4.Text == "" || textBox5.Text == "" )
+            if (textBox2.Text == "" ||  textBox3.Text == "" || textBox4.Text == "" || textBox5.Text == ""  || maskedTextBox1.Text=="")
             {
                 MessageBox.Show("Lütfen silinecek alanı (ID) boş  bırakmayın.", "Hata", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
@@ -54,7 +55,7 @@ namespace Stok_Takip_App_3441
 
         private void button3441_Click(object sender, EventArgs e)
         {
-            if (textBox2.Text == "" ||  textBox3.Text == "" || textBox4.Text == "" || textBox5.Text == "")
+            if (textBox2.Text == "" ||  textBox3.Text == "" || textBox4.Text == "" || textBox5.Text == "" || maskedTextBox1.Text=="")
             {
                 MessageBox.Show("Lütfen boş bırakmayın.", "Hata", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }

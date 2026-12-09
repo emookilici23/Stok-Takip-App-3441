@@ -42,9 +42,23 @@ namespace Stok_Takip_App_3441
             if(textBox2.Text==""|| textBox3.Text=="" || comboBox1.Text == "" || comboBox2.Text == "")
             {
 
-                MessageBox.Show("Satış detay ID (silinecek alan)  boş bırakmayın", "Hata", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show("Satış  boş bırakmayın", "Hata", MessageBoxButtons.OK, MessageBoxIcon.Error);
                   
             }
+
+            else if (textBox2.Text.Length >= 11 || textBox3.Text.Length >= 10)
+            {
+                MessageBox.Show("Miktar en fazla 11, fiyat 10 karakter olmalıdır.", "Sınır", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+
+            else
+            {
+
+            }
+
+
+
+
         }
 
         private void button3441_Click(object sender, EventArgs e)
@@ -56,7 +70,7 @@ namespace Stok_Takip_App_3441
 
 
 
-            else if (textBox2.Text.Length >= 11 || textBox3.Text.Length == 10)
+            else if (textBox2.Text.Length >= 11 || textBox3.Text.Length >= 10)
             {
                 MessageBox.Show("Miktar en fazla 11, fiyat 10 karakter olmalıdır.", "Sınır", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }

@@ -43,6 +43,11 @@ namespace Stok_Takip_App_3441
                 MessageBox.Show("Lütfen silinecek alanı  boş bırakmayın.", "Hata", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
 
+            else if (textBox2.Text.Length >= 45 || richTextBox1.Text.Length >= 100)
+            {
+                MessageBox.Show("Yetki adı en fazla 45, açıklama 100  karakter olmalıdır.", "Sınır", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+
             else
             {
 
@@ -64,7 +69,7 @@ namespace Stok_Takip_App_3441
             else 
             { 
             
-            
+             
             }
         }
 
