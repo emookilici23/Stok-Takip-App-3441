@@ -58,7 +58,7 @@ namespace Stok_Takip_App_3441
         public DataTable MusteriListele()
         {
             komut.CommandText = "SELECT * FROM musteriler";
-            SqlDataAdapter ada = new SqlDataAdapter();
+            SqlDataAdapter ada = new SqlDataAdapter(komut);
             DataTable dtb = new DataTable();
             ada.Fill(dtb);
             return dtb;

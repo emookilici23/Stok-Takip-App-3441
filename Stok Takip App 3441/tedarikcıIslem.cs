@@ -61,7 +61,7 @@ namespace Stok_Takip_App_3441
         public DataTable TedarıkcıListele()
         {
             komut.CommandText = "SELECT * FROM tedarikciler";
-            SqlDataAdapter ada = new SqlDataAdapter();
+            SqlDataAdapter ada = new SqlDataAdapter(komut);
             DataTable dtb = new DataTable();
             ada.Fill(dtb);
             return dtb;

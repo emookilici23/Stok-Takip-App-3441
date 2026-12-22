@@ -46,7 +46,7 @@ namespace Stok_Takip_App_3441
         {
             komut.CommandText = "SELECT * FROM yetkiler";
             DataTable be =new DataTable();
-            SqlDataAdapter r =new SqlDataAdapter();
+            SqlDataAdapter r =new SqlDataAdapter(komut);
             r.Fill(be);
             return be;
         }
