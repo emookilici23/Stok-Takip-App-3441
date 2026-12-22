@@ -1,4 +1,4 @@
-﻿using System;
+﻿ using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
@@ -24,32 +24,30 @@ namespace Stok_Takip_App_3441
         SqlCommand komut;
         public void KisiEkle()
         {
-            komut.CommandText = "INSERT INTO (kategori_id,kategori_adi) VALUES (@kid,@kad)";
-            komut.Parameters.AddWithValue("kid",kategorıID3441);
-            komut.Parameters.AddWithValue("kad",kategorAd3441);
+            komut.CommandText = "INSERT INTO kategoriler (kategori_adi) VALUES (@kad)";
+            
+            komut.Parameters.AddWithValue("@kad",kategorAd3441);
             komut.ExecuteNonQuery();
         }
 
         public void KisiSil()
         {
-            komut.CommandText = "DELETE FROM kategorıler WHERE kategori_id=@kid";
-            komut.Parameters.AddWithValue("kid", kategorıID3441);
+            komut.CommandText = "DELETE FROM kategoriler WHERE kategori_id=@kid";
+            komut.Parameters.AddWithValue("@kid", kategorıID3441);
             komut.ExecuteNonQuery();
         }
 
         public void KisiGüncelle()
         {
-            komut.CommandText = "UPDATE kategorıler SET kategori_adi=@kadd WHERE kategori_id=@kid";
-            komut.Parameters.AddWithValue("kid", kategorıID3441);
-
-
-            komut.Parameters.AddWithValue("kadd", kategorAd3441);
+            komut.CommandText = "UPDATE kategoriler SET kategori_adi=@kadd WHERE kategori_id=@kid";
+            komut.Parameters.AddWithValue("@kid", kategorıID3441);
+            komut.Parameters.AddWithValue("@kadd", kategorAd3441);
             komut.ExecuteNonQuery();
         }
 
         public DataTable KisiListele()
         {
-            komut.CommandText = "SELECT * FROM kategorıler";
+            komut.CommandText = "SELECT * FROM kategoriler";
             SqlDataAdapter adaa=new SqlDataAdapter(komut);
             DataTable tablo=new DataTable();
             adaa.Fill(tablo);
