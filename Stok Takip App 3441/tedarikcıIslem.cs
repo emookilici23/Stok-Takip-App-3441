@@ -1,10 +1,11 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Data;
+using System.Data.SqlClient;
+using System.IO;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
-using System.Data.SqlClient;
-using System.IO;
 
 namespace Stok_Takip_App_3441
 {
@@ -21,7 +22,52 @@ namespace Stok_Takip_App_3441
 
 
         SqlConnection bağğ;
-        SqlCommand kom;
+        SqlCommand komut;
+
+
+
+        public void TedarıkcıEkle()
+        {
+            komut.CommandText = "INSERT INTO tedarikciler (firma_adi,yetkili_adsoyad,telefon,mail,adres) VALUES (@firma_adi,@yetkili_adsoyad,@telefon,@mail,@adres)";
+            komut.Parameters.AddWithValue("@firma_adi", firmaadı3441);
+            komut.Parameters.AddWithValue("@yetkili_adsoyad",yetkiliadsad3441);
+            komut.Parameters.AddWithValue("@telefon", telefon3441);
+            komut.Parameters.AddWithValue("@mail", mail);
+            komut.Parameters.AddWithValue("@adres", adres);
+            komut.ExecuteNonQuery();
+        }
+
+        public void TedarıkcıSil()
+        {
+            komut.CommandText = "DELETE FROM tedarikciler WHERE id=@idd";
+            komut.Parameters.AddWithValue("@idd",ID3441);
+            komut.ExecuteNonQuery();
+        }
+
+        public void TedarıkcıGüncelle()
+        {
+            komut.CommandText = "UPDATE tedarikciler SET firma_adi=@firma_adi,yetkili_adsoyad=@yetkili_adsoyad,telefon=@telefon,mail=@mail,adres=@adres WHERE id=@id";
+             komut.Parameters.AddWithValue("@id",ID3441);
+            komut.Parameters.AddWithValue("@firma_adi", firmaadı3441);
+            komut.Parameters.AddWithValue("@yetkili_adsoyad", yetkiliadsad3441);
+            komut.Parameters.AddWithValue("@telefon", telefon3441);
+            komut.Parameters.AddWithValue("@mail", mail);
+            komut.Parameters.AddWithValue("@adres", adres);
+            komut.ExecuteNonQuery();
+
+
+        }
+
+        public DataTable TedarıkcıListele()
+        {
+            komut.CommandText = "SELECT * FROM tedarikciler";
+            SqlDataAdapter ada = new SqlDataAdapter();
+            DataTable dtb = new DataTable();
+            ada.Fill(dtb);
+            return dtb;
+        }
+
+
 
 
     }
