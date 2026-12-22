@@ -42,6 +42,8 @@
             this.button3441 = new System.Windows.Forms.Button();
             this.button23441 = new System.Windows.Forms.Button();
             this.button13441 = new System.Windows.Forms.Button();
+            this.label1 = new System.Windows.Forms.Label();
+            this.textBox1 = new System.Windows.Forms.TextBox();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
             this.SuspendLayout();
             // 
@@ -170,11 +172,29 @@
             this.button13441.UseVisualStyleBackColor = true;
             this.button13441.Click += new System.EventHandler(this.button13441_Click);
             // 
+            // label1
+            // 
+            this.label1.AutoSize = true;
+            this.label1.Location = new System.Drawing.Point(153, 338);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(29, 13);
+            this.label1.TabIndex = 16;
+            this.label1.Text = "Fiyat";
+            // 
+            // textBox1
+            // 
+            this.textBox1.Location = new System.Drawing.Point(209, 331);
+            this.textBox1.Name = "textBox1";
+            this.textBox1.Size = new System.Drawing.Size(124, 20);
+            this.textBox1.TabIndex = 17;
+            // 
             // urunler
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(920, 610);
+            this.Controls.Add(this.textBox1);
+            this.Controls.Add(this.label1);
             this.Controls.Add(this.button3441);
             this.Controls.Add(this.button23441);
             this.Controls.Add(this.button13441);
@@ -212,5 +232,7 @@
         private System.Windows.Forms.Button button3441;
         private System.Windows.Forms.Button button23441;
         private System.Windows.Forms.Button button13441;
+        private System.Windows.Forms.Label label1;
+        private System.Windows.Forms.TextBox textBox1;
     }
 }
