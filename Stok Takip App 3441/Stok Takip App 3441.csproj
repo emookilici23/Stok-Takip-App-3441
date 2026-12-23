@@ -103,6 +103,7 @@
     <Compile Include="urunler.Designer.cs">
       <DependentUpon>urunler.cs</DependentUpon>
     </Compile>
+    <Compile Include="VeriTabaniBaglantisi.cs" />
     <Compile Include="yetkiler.cs">
       <SubType>Form</SubType>
     </Compile>
