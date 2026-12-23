@@ -25,6 +25,10 @@ namespace Stok_Takip_App_3441
         SqlConnection bağlantı; 
         SqlCommand komut;
 
+
+   
+
+
        
        
 
