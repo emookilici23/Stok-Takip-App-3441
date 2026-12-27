@@ -16,12 +16,16 @@ namespace Stok_Takip_App_3441
 
         public  kategorıIslem()
         {
-            //Yapıcı VT, YOK OLMAZ
+            BŞbaglanti=new VeriTabaniBaglantisi();
+            bağlantı = BŞbaglanti.baglan();
+            komut = new SqlCommand();
+            komut.Connection = bağlantı;
         }
 
 
         SqlConnection bağlantı;
         SqlCommand komut;
+        VeriTabaniBaglantisi BŞbaglanti;
         public void KisiEkle()
         {
             komut.CommandText = "INSERT INTO kategoriler (kategori_adi) VALUES (@kad)";
