@@ -20,6 +20,17 @@ namespace Stok_Takip_App_3441
 
         SqlConnection bağlantı;
         SqlCommand komut;
+        VeriTabaniBaglantisi BŞbaglanti;
+
+
+         public urunIslem()
+        {
+            BŞbaglanti = new VeriTabaniBaglantisi();
+            bağlantı = BŞbaglanti.baglan();
+            komut = new SqlCommand();
+            komut.Connection = bağlantı;
+        }
+
 
 
 
