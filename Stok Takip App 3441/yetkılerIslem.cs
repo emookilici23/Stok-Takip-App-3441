@@ -17,10 +17,21 @@ namespace Stok_Takip_App_3441
 
         SqlConnection bağlantı;
         SqlCommand komut;
-    
-    
-    
-    public void YetkiEkle()
+        VeriTabaniBaglantisi BŞbaglanti;
+
+
+        public yetkılerIslem()
+        {
+            BŞbaglanti = new VeriTabaniBaglantisi();
+            bağlantı= BŞbaglanti.baglan();
+            komut = new SqlCommand();
+            komut.Connection = bağlantı;
+        }
+
+
+
+
+        public void YetkiEkle()
         {
             komut.CommandText = "INSERT INTO yetkiler (yetki_adi,aciklama) VALUES (@yetki_adi,@aciklama)";
             komut.Parameters.AddWithValue("@yetki_adi",yetkiAdi3441);
