@@ -136,13 +136,13 @@
             this.dataGridView1.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.dataGridView1.Location = new System.Drawing.Point(410, 80);
             this.dataGridView1.Name = "dataGridView1";
-            this.dataGridView1.Size = new System.Drawing.Size(341, 184);
+            this.dataGridView1.Size = new System.Drawing.Size(423, 236);
             this.dataGridView1.TabIndex = 42;
             // 
             // button3441
             // 
             this.button3441.Image = global::Stok_Takip_App_3441.Properties.Resources.blue;
-            this.button3441.Location = new System.Drawing.Point(600, 338);
+            this.button3441.Location = new System.Drawing.Point(632, 366);
             this.button3441.Name = "button3441";
             this.button3441.Size = new System.Drawing.Size(98, 47);
             this.button3441.TabIndex = 45;
@@ -154,7 +154,7 @@
             // button23441
             // 
             this.button23441.Image = global::Stok_Takip_App_3441.Properties.Resources.delete;
-            this.button23441.Location = new System.Drawing.Point(491, 338);
+            this.button23441.Location = new System.Drawing.Point(523, 366);
             this.button23441.Name = "button23441";
             this.button23441.Size = new System.Drawing.Size(83, 47);
             this.button23441.TabIndex = 44;
@@ -166,7 +166,7 @@
             // button13441
             // 
             this.button13441.Image = global::Stok_Takip_App_3441.Properties.Resources.circle1;
-            this.button13441.Location = new System.Drawing.Point(381, 338);
+            this.button13441.Location = new System.Drawing.Point(413, 366);
             this.button13441.Name = "button13441";
             this.button13441.Size = new System.Drawing.Size(83, 47);
             this.button13441.TabIndex = 43;
@@ -205,7 +205,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(843, 502);
+            this.ClientSize = new System.Drawing.Size(888, 502);
             this.Controls.Add(this.label7);
             this.Controls.Add(this.label1);
             this.Controls.Add(this.textBox2);
