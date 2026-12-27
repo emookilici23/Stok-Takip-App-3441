@@ -42,6 +42,9 @@
             this.button3441 = new System.Windows.Forms.Button();
             this.button23441 = new System.Windows.Forms.Button();
             this.button13441 = new System.Windows.Forms.Button();
+            this.textBox2 = new System.Windows.Forms.TextBox();
+            this.label1 = new System.Windows.Forms.Label();
+            this.label7 = new System.Windows.Forms.Label();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
             this.SuspendLayout();
             // 
@@ -172,11 +175,40 @@
             this.button13441.UseVisualStyleBackColor = true;
             this.button13441.Click += new System.EventHandler(this.button13441_Click);
             // 
+            // textBox2
+            // 
+            this.textBox2.Location = new System.Drawing.Point(155, 397);
+            this.textBox2.Name = "textBox2";
+            this.textBox2.Size = new System.Drawing.Size(100, 20);
+            this.textBox2.TabIndex = 46;
+            // 
+            // label1
+            // 
+            this.label1.AutoSize = true;
+            this.label1.Location = new System.Drawing.Point(102, 400);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(30, 13);
+            this.label1.TabIndex = 47;
+            this.label1.Text = "Not :";
+            // 
+            // label7
+            // 
+            this.label7.AutoSize = true;
+            this.label7.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(162)));
+            this.label7.Location = new System.Drawing.Point(309, 448);
+            this.label7.Name = "label7";
+            this.label7.Size = new System.Drawing.Size(265, 25);
+            this.label7.TabIndex = 48;
+            this.label7.Text = "NOT BOŞ GEÇİLEBİLİR!";
+            // 
             // satislar
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(843, 502);
+            this.Controls.Add(this.label7);
+            this.Controls.Add(this.label1);
+            this.Controls.Add(this.textBox2);
             this.Controls.Add(this.button3441);
             this.Controls.Add(this.button23441);
             this.Controls.Add(this.button13441);
@@ -214,5 +246,8 @@
         private System.Windows.Forms.Button button3441;
         private System.Windows.Forms.Button button23441;
         private System.Windows.Forms.Button button13441;
+        private System.Windows.Forms.TextBox textBox2;
+        private System.Windows.Forms.Label label1;
+        private System.Windows.Forms.Label label7;
     }
 }

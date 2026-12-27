@@ -14,6 +14,7 @@ namespace Stok_Takip_App_3441
         public int PersonelID3441 {  get; set; }
         public string adres3441 {  get; set; }
         public string satisTarih3441 {  get; set; }
+        public string not3441 { get; set; }
 
 
         SqlConnection bağ;

@@ -30,9 +30,9 @@ namespace Stok_Takip_App_3441
 
 
 
-            else if (textBox5.Text.Length >= 100)
+            else if (textBox5.Text.Length >= 100 || textBox2.Text.Length >= 100)
             {
-                MessageBox.Show("Adres alanı en fazla 100 karakterli olmalıdır.", "Sınır", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show("Adres alanı ve not alanı en fazla 100 karakterli olmalıdır.", "Sınır", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
 
 
@@ -54,9 +54,9 @@ namespace Stok_Takip_App_3441
                 MessageBox.Show("Lütfen boş bırakmayın.", "Hata", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
 
-            else if (textBox5.Text.Length >= 100)
+            else if (textBox5.Text.Length >= 100 || textBox2.Text.Length>=100)
             {
-                MessageBox.Show("Adres alanı en fazla 100 karakterli olmalıdır.", "Sınır", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show("Adres alanı ve not alanı en fazla 100 karakterli olmalıdır.", "Sınır", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
 
 
@@ -77,9 +77,9 @@ namespace Stok_Takip_App_3441
             }
 
 
-            else if (textBox5.Text.Length >= 100)
+            else if (textBox5.Text.Length >= 100 || textBox2.Text.Length >= 100)
             {
-                MessageBox.Show("Adres alanı en fazla 100 karakterli olmalıdır.", "Sınır", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show("Adres alanı ve not alanı en fazla 100 karakterli olmalıdır.", "Sınır", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
             else
             {
