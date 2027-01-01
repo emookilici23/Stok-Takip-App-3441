@@ -2,12 +2,13 @@
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
+using System.Data.SqlClient;
 using System.Drawing;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
-using System.Data.SqlClient;
+using static System.Windows.Forms.VisualStyles.VisualStyleElement;
 
 namespace Stok_Takip_App_3441
 {
@@ -48,6 +49,21 @@ namespace Stok_Takip_App_3441
                 MessageBox.Show("Hatalı Giriş","hata",MessageBoxButtons.OK,MessageBoxIcon.Error);
             }
 
+        }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+            if (siftetxt3441.UseSystemPasswordChar == true)
+            {
+                siftetxt3441.UseSystemPasswordChar = false;
+                button2.Text = "GİZLE";
+            }
+
+            else
+            {
+                siftetxt3441.UseSystemPasswordChar = true;
+                button2.Text = "GÖSTER";
+            }
         }
     }
 }
