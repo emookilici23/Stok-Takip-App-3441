@@ -47,7 +47,7 @@ namespace Stok_Takip_App_3441
             komut.Parameters.AddWithValue("@adres", adres);
             komut.Parameters.AddWithValue("@kullanici_adi", kullanıcıadı3441);
             komut.Parameters.AddWithValue("@sifre", sifre3441);
-            komut.Parameters.AddWithValue("d@yetki_id", yetkiid3441);
+            komut.Parameters.AddWithValue("@yetki_id", yetkiid3441);
             komut.ExecuteNonQuery();
         }
 

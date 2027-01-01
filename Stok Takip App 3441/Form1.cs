@@ -30,6 +30,23 @@ namespace Stok_Takip_App_3441
             girikkontrol.sife3441 = siftetxt3441.Text;
 
 
+            int yetki = girikkontrol.GirişKontrol();
+
+            if (yetki == 1)
+            { 
+                 MessageBox.Show("Yetkili Giriş Yapıldı.","Giriş Başarılı",MessageBoxButtons.OK,MessageBoxIcon.Information);
+            }
+            else if (yetki == 2) 
+            {
+                       kategoriler ktg=new kategoriler();
+                this.Hide();
+                ktg.Show();
+
+            }
+            else
+            {
+                MessageBox.Show("Hatalı Giriş","hata",MessageBoxButtons.OK,MessageBoxIcon.Error);
+            }
 
         }
     }
