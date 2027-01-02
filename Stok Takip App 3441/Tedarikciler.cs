@@ -88,6 +88,20 @@ namespace Stok_Takip_App_3441
 
             else
             {
+                 if (secilenID==-1) return;
+                tedarikcıIslem tk = new tedarikcıIslem();
+                tk.ID3441= secilenID;
+                tk.firmaadı3441=textBox2.Text;
+                tk.yetkiliadsad3441=textBox3.Text;
+                string rakam = new string(maskedTextBox1.Text.Where(char.IsDigit).ToArray());
+                if (long.TryParse(rakam, out long tel))
+                {
+                    tk.telefon3441 = (int)tel;
+                }
+                tk.mail=textBox4.Text;
+                tk.adres=textBox5.Text;
+                tk.TedarıkcıGüncelle();
+                dataGridView1.DataSource = tk.TedarıkcıListele();
 
             }
         }
