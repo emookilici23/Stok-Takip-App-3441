@@ -105,7 +105,8 @@ namespace Stok_Takip_App_3441
 
         private void urunler_Load(object sender, EventArgs e)
         {
-      
+            urunIslem ürü = new urunIslem();
+            dataGridView1.DataSource = ürü.UrunListele();
         }
     }
 }
