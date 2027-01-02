@@ -67,6 +67,14 @@ namespace Stok_Takip_App_3441
             {
                 MessageBox.Show("Kategori adı en fazla 45 karakter olmalıdır.", "Sınır", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
+
+            else
+            {
+                kategorıIslem kt = new kategorıIslem();
+                kt.kategorıID3441 = SeciliID;
+                kt.KisiSil();
+                dataGridView1.DataSource= kt.KisiListele();
+            }
         }
 
         private void button3441_Click(object sender, EventArgs e)
@@ -80,6 +88,12 @@ namespace Stok_Takip_App_3441
             {
                 MessageBox.Show("Kategori adı en fazla 45 karakter olmalıdır.", "Sınır", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
+        }
+
+        private void dataGridView1_CellClick(object sender, DataGridViewCellEventArgs e)
+        {
+            SeciliID = int.Parse(dataGridView1.CurrentRow.Cells[0].Value.ToString());
+            textBox2.Text = dataGridView1.CurrentRow.Cells[1].Value.ToString();
         }
     }
 }
