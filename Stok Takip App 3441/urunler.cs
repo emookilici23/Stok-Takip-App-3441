@@ -49,11 +49,16 @@ namespace Stok_Takip_App_3441
 
         private void button23441_Click(object sender, EventArgs e)
         {
-            if (textBox2.Text == "" || textBox3.Text == "" || textBox4.Text == "" || textBox5.Text == "" || richTextBox1.Text == "" || fiyattxt3441.Text=="")
+            if (textBox2.Text == "" || textBox3.Text == "" || textBox4.Text == "" || textBox5.Text == "" || richTextBox1.Text == "" || fiyattxt3441.Text == "")
             {
                 MessageBox.Show("Lütfen  boş bırakmayın.", "Hata", MessageBoxButtons.OK, MessageBoxIcon.Error);
 
 
+            }
+
+            else if (textBox2.Text.Length >= 45 || richTextBox1.Text.Length >= 100)
+            {
+                MessageBox.Show("Ürün Adı alanı en fazla 45, açıklama 100 karakterli olmalıdır.", "Sınır", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
 
             else
