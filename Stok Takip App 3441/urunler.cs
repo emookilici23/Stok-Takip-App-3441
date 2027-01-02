@@ -21,10 +21,11 @@ namespace Stok_Takip_App_3441
         {
 
         }
+           int seciliID=-1;
 
         private void button13441_Click(object sender, EventArgs e)
         {
-            if ( textBox2.Text == "" || textBox3.Text == "" || textBox4.Text=="" || textBox5.Text=="" || richTextBox1.Text=="" || textBox1.Text == "")
+            if ( textBox2.Text == "" || textBox3.Text == "" || textBox4.Text=="" || textBox5.Text=="" || richTextBox1.Text=="" || fiyattxt3441.Text == "")
             {
                 MessageBox.Show("Lütfen boş bırakmayın.", "Hata", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
@@ -48,7 +49,7 @@ namespace Stok_Takip_App_3441
 
         private void button23441_Click(object sender, EventArgs e)
         {
-            if (textBox2.Text == "" || textBox3.Text == "" || textBox4.Text == "" || textBox5.Text == "" || richTextBox1.Text == "" || textBox1.Text=="")
+            if (textBox2.Text == "" || textBox3.Text == "" || textBox4.Text == "" || textBox5.Text == "" || richTextBox1.Text == "" || fiyattxt3441.Text=="")
             {
                 MessageBox.Show("Lütfen  boş bırakmayın.", "Hata", MessageBoxButtons.OK, MessageBoxIcon.Error);
 
@@ -67,7 +68,7 @@ namespace Stok_Takip_App_3441
         private void button3441_Click(object sender, EventArgs e)
         {
 
-            if (textBox2.Text == "" || textBox3.Text == "" || textBox4.Text == "" || textBox5.Text == "" || richTextBox1.Text == "" || textBox1.Text == "")
+            if (textBox2.Text == "" || textBox3.Text == "" || textBox4.Text == "" || textBox5.Text == "" || richTextBox1.Text == "" || fiyattxt3441.Text == "")
             {
                 MessageBox.Show("Lütfen boş bırakmayın.", "Hata", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
@@ -83,6 +84,28 @@ namespace Stok_Takip_App_3441
 
 
 
+        }
+
+        private void dataGridView1_CellClick(object sender, DataGridViewCellEventArgs e)
+        {
+            seciliID = int.Parse(dataGridView1.CurrentRow.Cells[0].Value.ToString());
+            textBox2.Text = dataGridView1.CurrentRow.Cells[1].Value.ToString();
+            textBox3.Text = dataGridView1.CurrentRow.Cells[2].Value.ToString();
+            textBox4.Text = dataGridView1.CurrentRow.Cells[3].Value.ToString();
+            textBox5.Text = dataGridView1.CurrentRow.Cells[4].Value.ToString();
+            fiyattxt3441.Text = dataGridView1.CurrentRow.Cells[5].Value.ToString();
+            richTextBox1.Text = dataGridView1.CurrentRow.Cells[6].Value.ToString();
+
+        }
+
+        private void dataGridView1_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        {
+        
+        }
+
+        private void urunler_Load(object sender, EventArgs e)
+        {
+      
         }
     }
 }
