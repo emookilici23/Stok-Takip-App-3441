@@ -88,6 +88,14 @@ namespace Stok_Takip_App_3441
             {
                 MessageBox.Show("Kategori adı en fazla 45 karakter olmalıdır.", "Sınır", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
+            else
+            {
+                kategorıIslem kt = new kategorıIslem();
+                kt.kategorıID3441 = SeciliID;
+                kt.kategorAd3441=textBox2.Text;
+                kt.KisiGüncelle();
+                dataGridView1.DataSource = kt.KisiListele();
+            }
         }
 
         private void dataGridView1_CellClick(object sender, DataGridViewCellEventArgs e)
