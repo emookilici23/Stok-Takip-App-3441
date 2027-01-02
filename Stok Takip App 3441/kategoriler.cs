@@ -30,7 +30,8 @@ namespace Stok_Takip_App_3441
 
         private void kategoriler_Load(object sender, EventArgs e)
         {
-
+             kategorıIslem kategorı = new kategorıIslem();
+            dataGridView1.DataSource = kategorı.KisiListele();
         
         }
 
