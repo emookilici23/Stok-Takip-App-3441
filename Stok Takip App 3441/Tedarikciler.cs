@@ -17,7 +17,7 @@ namespace Stok_Takip_App_3441
         {
             InitializeComponent();
         }
-
+        int secilenID = -1;
         private void button13441_Click(object sender, EventArgs e)
         {
             if( textBox2.Text==""|| textBox3.Text==""|| textBox4.Text==""|| textBox5.Text==""|| maskedTextBox1.Text == "")
@@ -80,6 +80,16 @@ namespace Stok_Takip_App_3441
         private void Tedarikciler_Load(object sender, EventArgs e)
         {
 
+        }
+
+        private void dataGridView1_CellClick(object sender, DataGridViewCellEventArgs e)
+        {
+            secilenID = int.Parse(dataGridView1.CurrentRow.Cells[0].Value.ToString());
+            textBox2.Text=dataGridView1.CurrentRow.Cells[1].Value.ToString();
+            textBox3.Text=dataGridView1.CurrentRow.Cells[2].Value.ToString();
+            maskedTextBox1.Text=dataGridView1.CurrentRow.Cells[3].Value.ToString();
+            textBox4.Text=dataGridView1.CurrentRow.Cells[4].Value.ToString();
+            textBox5.Text=dataGridView1.CurrentRow.Cells[5].Value.ToString();
         }
     }
 }
