@@ -79,7 +79,8 @@ namespace Stok_Takip_App_3441
 
         private void Tedarikciler_Load(object sender, EventArgs e)
         {
-
+            tedarikcıIslem tk = new tedarikcıIslem();
+            dataGridView1.DataSource = tk.TedarıkcıListele();
         }
 
         private void dataGridView1_CellClick(object sender, DataGridViewCellEventArgs e)
