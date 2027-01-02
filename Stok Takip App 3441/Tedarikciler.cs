@@ -63,8 +63,12 @@ namespace Stok_Takip_App_3441
             }
 
             else
-            {
-
+            {    
+                if (secilenID==-1) return;
+                tedarikcıIslem tk = new tedarikcıIslem();
+                tk.ID3441 = secilenID;
+                tk.TedarıkcıSil();
+                dataGridView1.DataSource = tk.TedarıkcıListele();
             }
 
         }
